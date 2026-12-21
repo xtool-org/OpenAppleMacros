@@ -46,7 +46,7 @@ function main() {
     fi
     if [[ "$version" != "$expected_xcode_version" ]]; then
         echo "Xcode version mismatch: expected '$expected_xcode_version', got '$version'" >&2
-        if [[ -n ${OAM_IGNORE_XCODE_VERSION:-} ]]; then
+        if [[ ${OAM_IGNORE_XCODE_VERSION:-} == "1" ]]; then
             echo "Running anyway due to OAM_IGNORE_XCODE_VERSION=1" >&2
         else
             echo "Set OAM_IGNORE_XCODE_VERSION=1 to run anyway" >&2

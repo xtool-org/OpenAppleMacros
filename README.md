@@ -6,7 +6,7 @@ Open source implementations of Apple SDK macros.
 
 We always track one specific version of Xcode at a time. OAM macros aim to be byte-for-byte compatible with Apple's macros in the tracked version (although we're not entirely there yet).
 
-Currently tracking: **Xcode 27.0.0 (27A266a)**.
+Currently tracking: **Xcode 27.2.0 (27B52)**.
 
 ## Usage
 
