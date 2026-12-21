@@ -83,13 +83,13 @@ Applies to `AppKit`, `SwiftUI`, `UIKit`, `WidgetKit`
 | Macro | Status | Notes |
 | - | - | - |
 | `@Attribute` | ✅ | |
-| `@Index` | ✅ | Expands to empty output; contributes to `schemaMetadata` |
+| `#Index` | ✅ | |
 | `@Model` | ✅ | |
 | `@ModelActor` | ✅ | |
 | `@Query` | ✅ | |
 | `@Relationship` | ✅ | |
 | `@Transient` | ✅ | |
-| `@Unique` | ✅ | Expands to empty output; contributes to `schemaMetadata` |
+| `#Unique` | ✅ | |
 | `_PersistedProperty` | ✅ | |
 | `_TransformablePersistedProperty` | ✅ | |
 
