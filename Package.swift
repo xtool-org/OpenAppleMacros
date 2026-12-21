@@ -4,6 +4,24 @@ import PackageDescription
 
 let macroTargets: [Target] = [
     .target(
+        name: "FoundationMacros",
+        dependencies: [
+            "OpenAppleMacrosBase",
+            .product(name: "SwiftDiagnostics", package: "swift-syntax"),
+            .product(name: "SwiftSyntaxBuilder", package: "swift-syntax"),
+            .product(name: "SwiftIfConfig", package: "swift-syntax"),
+        ],
+        exclude: [
+            "Vendored/LICENSE.md",
+            "Vendored/NOTICE.txt",
+            "Vendored/REF",
+        ],
+        swiftSettings: [
+            // explicitly enable the mode where we codegen for Apple Foundation
+            .define("FOUNDATION_FRAMEWORK"),
+        ],
+    ),
+    .target(
         name: "FoundationModelsMacros",
         dependencies: [
             "OpenAppleMacrosBase",

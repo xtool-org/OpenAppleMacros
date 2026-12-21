@@ -4,7 +4,7 @@ This repo is an open source implementations of proprietary Apple SDK macros.
 
 **In scope:** macros that are specific to Apple frameworks (e.g. SwiftUI, SwiftData) and are not in the open source https://swift.org toolchain distributions.
 
-**Mostly out of scope:** macros that are already in the open source toolchains.
+**Mostly out of scope:** macros that are already in the open source toolchains. Exception: some macros like `FoundationMacros` have different codegen in the Linux OSS toolchain, so we vendor our own version.
 
 ## Testing
 

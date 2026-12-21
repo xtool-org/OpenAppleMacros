@@ -55,6 +55,17 @@ more than just the macros.
 | `@DeferredProperty` | ❌ | |
 | `@UnionValue` | ❌ | |
 
+### ✅ Foundation
+
+The Swift Linux toolchain provides `FoundationMacros`, but that version is slightly different
+from the one for Apple targets, so we need to bundle our own copy.
+
+| Macro | Status | Notes |
+| - | - | - |
+| `#bundle` | ✅ | |
+| `#Expression` | ✅ | |
+| `#Predicate` | ✅ | |
+
 ### ✅ FoundationModels
 
 | Macro | Status | Notes |
