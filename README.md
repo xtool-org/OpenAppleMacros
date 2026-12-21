@@ -90,8 +90,8 @@ Applies to `AppKit`, `SwiftUI`, `UIKit`, `WidgetKit`
 | `@Relationship` | ✅ | |
 | `@Transient` | ✅ | |
 | `#Unique` | ✅ | |
-| `_PersistedProperty` | ✅ | |
-| `_TransformablePersistedProperty` | ✅ | |
+| `@_PersistedProperty` | ✅ | |
+| `@_TransformablePersistedProperty` | ✅ | |
 
 ### ✅ SwiftUI
 
