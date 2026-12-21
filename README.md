@@ -36,6 +36,8 @@ Legend:
 - 🌗 = partially supported
 - ❌ = not yet supported
 
+<!-- Note: these tables exclude underscored macros (like @_Foo) since those are implementation details -->
+
 ### ❌ AppIntents
 
 AppIntents also emits extra metadata via `appintentsmetadataprocessor`, so implementing support will require
@@ -67,7 +69,7 @@ Applies to `AppKit`, `SwiftUI`, `UIKit`, `WidgetKit`
 
 | Macro | Status | Notes |
 | - | - | - |
-| `@Preview` | 🌗 | Expands to empty output |
+| `#Preview` | 🌗 | Expands to empty output |
 | `@Previewable` | 🌗 | Expands to empty output |
 
 ### ❌ StateReporting
@@ -90,8 +92,6 @@ Applies to `AppKit`, `SwiftUI`, `UIKit`, `WidgetKit`
 | `@Relationship` | ✅ | |
 | `@Transient` | ✅ | |
 | `#Unique` | ✅ | |
-| `@_PersistedProperty` | ✅ | |
-| `@_TransformablePersistedProperty` | ✅ | |
 
 ### ✅ SwiftUI
 
@@ -107,4 +107,4 @@ Applies to `AppKit`, `SwiftUI`, `UIKit`, `WidgetKit`
 | Macro | Status | Notes |
 | - | - | - |
 | `@Parameter` | ❌ | |
-| `@Rule` | ❌ | |
+| `#Rule` | ❌ | |
