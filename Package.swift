@@ -99,5 +99,12 @@ let package = Package(
                 "OpenAppleMacrosKit",
             ]
         ),
+        .testTarget(
+            name: "AppIntentsMacrosTests",
+            dependencies: [
+                "AppIntentsMacros",
+                .product(name: "SwiftSyntaxMacrosTestSupport", package: "swift-syntax"),
+            ]
+        ),
     ] + macroTargets
 )
