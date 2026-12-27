@@ -38,7 +38,7 @@ Legend:
 
 <!-- Note: these tables exclude underscored macros (like @_Foo) since those are implementation details -->
 
-### ❌ AppIntents
+### 🌗 AppIntents
 
 AppIntents also emits extra metadata via `appintentsmetadataprocessor`, so implementing support will require
 more than just the macros.
@@ -51,8 +51,8 @@ more than just the macros.
 | `@AssistantEntity` | ❌ | |
 | `@AssistantEnum` | ❌ | |
 | `@AssistantIntent` | ❌ | |
-| `@ComputedProperty` | ❌ | |
-| `@DeferredProperty` | ❌ | |
+| `@ComputedProperty` | ✅ | |
+| `@DeferredProperty` | ✅ | |
 | `@UnionValue` | ❌ | |
 
 ### ✅ Foundation
