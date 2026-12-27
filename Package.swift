@@ -4,6 +4,13 @@ import PackageDescription
 
 let macroTargets: [Target] = [
     .target(
+        name: "AppIntentsMacros",
+        dependencies: [
+            "OpenAppleMacrosBase",
+            .product(name: "SwiftDiagnostics", package: "swift-syntax"),
+        ],
+    ),
+    .target(
         name: "FoundationMacros",
         dependencies: [
             "OpenAppleMacrosBase",
@@ -91,6 +98,6 @@ let package = Package(
             dependencies: [
                 "OpenAppleMacrosKit",
             ]
-        )
+        ),
     ] + macroTargets
 )
